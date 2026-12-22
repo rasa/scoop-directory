@@ -29,6 +29,7 @@ https://github.com/gexclaude/scoop-bucket.git
 https://github.com/ghchinoy/scoop-ce.git
 https://github.com/ghchinoy/scoop-roguewave.git
 https://github.com/goreleaser/scoop-bucket.git
+https://github.com/Gorstaks/scoop-bucket.git
 https://github.com/gpailler/scoop-apps.git
 https://github.com/GreatGodApollo/trough.git
 https://github.com/guitarrapc/scoop-bucket.git
