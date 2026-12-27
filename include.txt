@@ -111,3 +111,4 @@ https://github.com/h4ck4life/scoop-bucket.git
 https://github.com/edwin-hao-ai/scoop-remotecrab.git
 https://github.com/aistudio12/socialmediascraper-mcp-node.git
 https://github.com/haidood/scoop-chroma-audio.git
+https://github.com/benny-cz/scoop-bucket.git
