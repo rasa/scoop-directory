@@ -58,6 +58,7 @@ https://github.com/masonm12/scoop-personal.git
 https://github.com/mattkang/scoop-bucket.git
 https://github.com/MCOfficer/scoop-bucket.git
 https://github.com/MCOfficer/scoop-nirsoft.git
+https://github.com/Mine-FNL/scoop-bucket.git
 https://github.com/mmichaelis/scoop-bucket.git
 https://github.com/monotykamary/toms-scoop-bucket.git
 https://github.com/narnaud/scoop-bucket.git
