@@ -1,4 +1,5 @@
 url
+https://github.com/muhib-karim/scoop-humming.git
 https://github.com/tod-org/tod.git
 https://github.com/gendloop/gendloopBucket.git
 https://github.com/okibcn/Bucket.git
